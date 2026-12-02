@@ -54,7 +54,6 @@ export function useData() {
           mpcSummaries: meta?.mpc_summaries ?? {},
           mpcNews: meta?.mpc_news ?? {},
           upcomingReleases: meta?.upcoming_releases ?? [],
-          syntheticCurve: meta?.synthetic_mpc_curve ?? null,
           commentary: commentary?.entries ?? [],
           daily: daily?.observations ?? [],
           positioning: positioning ?? {},

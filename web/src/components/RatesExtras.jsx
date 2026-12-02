@@ -151,7 +151,7 @@ export function OisCurveTable({ curve }) {
     <Table
       title="SONIA OIS curve"
       subtitle={`Bank of England OIS spot curve, ${curve.as_of ? dayLong(curve.as_of) : ''}. Against SONIA (${pct(curve.sonia, 2)}).`}
-      footer="A tenor above SONIA means the market prices SONIA higher on average over that horizon (hikes); below means cuts. Read off the same curve, in the same discount-factor space, as the synthetic MPC OIS curve above."
+      footer="A tenor above SONIA means the market prices SONIA higher on average over that horizon (hikes); below means cuts."
       minWidth="min-w-[360px]"
     >
       <thead className="border-b border-hairline"><tr><Th>Tenor</Th><Th right>Rate</Th><Th right>vs SONIA</Th></tr></thead>
@@ -168,7 +168,7 @@ export function OisCurveTable({ curve }) {
   )
 }
 
-/** Refinitiv MPC-dated OIS, shown next to — not instead of — the synthetic curve. */
+/** Refinitiv MPC-dated OIS. */
 export function MpcOisTable({ data, status }) {
   const rows = data?.meetings ?? []
   if (!rows.length) {
@@ -179,10 +179,6 @@ export function MpcOisTable({ data, status }) {
       <section className="card card-pad" aria-label="Refinitiv MPC-dated OIS">
         <div className="label-xs">Refinitiv MPC-dated OIS</div>
         <p className="mt-2 text-xs leading-relaxed text-muted">{reason}</p>
-        <p className="mt-2 text-[11px] leading-relaxed text-faint">
-          The synthetic MPC OIS curve above bootstraps the same meeting-by-meeting path from the
-          Bank of England's public curve, so it stays available either way.
-        </p>
       </section>
     )
   }
@@ -190,7 +186,7 @@ export function MpcOisTable({ data, status }) {
     <Table
       title="MPC-dated OIS (Refinitiv)"
       subtitle={`Meeting-dated SONIA OIS: each contract runs from one MPC meeting to the next. Moves against SONIA (${pct(data.reference_sonia, 2)}).`}
-      footer="A direct market quote of the step priced at each meeting, for comparison with the synthetic curve bootstrapped from the Bank's public OIS curve. Latest close from Refinitiv historical pricing."
+      footer="A direct market quote of the step priced at each meeting. Latest close from Refinitiv historical pricing."
     >
       <thead className="border-b border-hairline">
         <tr><Th>From meeting</Th><Th right>Rate</Th><Th right>Change</Th><Th right>Cumulative</Th><Th right>RIC</Th></tr>

@@ -9,7 +9,6 @@ import GrowthChart from './components/GrowthChart.jsx'
 import BoEWatch from './components/BoEWatch.jsx'
 import { MarketPricingChart, RealRateChart } from './components/RatesView.jsx'
 import { VoteBreakdownCard, MonetaryPolicySummaryCard } from './components/MpcInsightPanel.jsx'
-import SyntheticCurveTable from './components/SyntheticCurveTable.jsx'
 import DrilldownPanel from './components/DrilldownPanel.jsx'
 import UpcomingReleasesCard from './components/UpcomingReleases.jsx'
 import LatestNewsCard from './components/MpcNews.jsx'
@@ -343,7 +342,6 @@ python fetcher/fetch.py --no-llm{'\n'}npm --prefix web run dev
             </div>
             <MonetaryPolicySummaryCard decision={focusDecision} summary={focusSummary} />
             <RealRateChart data={view} />
-            <SyntheticCurveTable curve={state.syntheticCurve} />
 
             {daily.length > 0 && (
               <>

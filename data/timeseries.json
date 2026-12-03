@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T05:14:17+00:00",
+  "generated_at": "2026-12-03T05:14:40+00:00",
   "start": "2015-01",
   "observations": [
     {
@@ -8819,10 +8819,10 @@
       "wage_growth": null,
       "gdp_growth": null,
       "policy_rate": 4.0,
-      "expected_rate": 4.24,
+      "expected_rate": 4.22,
       "ois_m1": 3.99,
-      "ois_m2": 4.16,
-      "pricing_bp": 23.9,
+      "ois_m2": 4.15,
+      "pricing_bp": 22.4,
       "ois_3m": 4.2,
       "ois_2y": 4.68,
       "contributions": {
@@ -8861,12 +8861,74 @@
         "wage_growth": null,
         "gdp_growth": null,
         "policy_rate": 0.25,
-        "expected_rate": 0.24,
+        "expected_rate": 0.22,
         "ois_3m": 0.19,
         "ois_2y": 0.04
       },
       "real_rate": null,
-      "expected_gap": 0.24
+      "expected_gap": 0.22
+    },
+    {
+      "date": "2026-12",
+      "headline_cpi": null,
+      "core_cpi": null,
+      "services_cpi": null,
+      "goods_cpi": null,
+      "core_goods_cpi": null,
+      "food_cpi": null,
+      "energy_cpi": null,
+      "alcohol_tobacco_cpi": null,
+      "wage_growth": null,
+      "gdp_growth": null,
+      "policy_rate": 4.0,
+      "expected_rate": null,
+      "ois_m1": null,
+      "ois_m2": null,
+      "pricing_bp": null,
+      "ois_3m": 4.2,
+      "ois_2y": 4.76,
+      "contributions": {
+        "services": null,
+        "core_goods": null,
+        "food": null,
+        "energy": null,
+        "alcohol_tobacco": null,
+        "other": null
+      },
+      "weights": {
+        "services": 470.0,
+        "core_goods": 324.9,
+        "food": 109.6,
+        "energy": 58.4,
+        "alcohol_tobacco": 37.2
+      },
+      "index": {
+        "headline": null,
+        "core": null,
+        "services": null,
+        "core_goods": null,
+        "energy": null,
+        "food": null,
+        "alcohol_tobacco": null
+      },
+      "headline_contribution": null,
+      "mom": {
+        "headline_cpi": null,
+        "core_cpi": null,
+        "services_cpi": null,
+        "core_goods_cpi": null,
+        "food_cpi": null,
+        "energy_cpi": null,
+        "alcohol_tobacco_cpi": null,
+        "wage_growth": null,
+        "gdp_growth": null,
+        "policy_rate": 0.0,
+        "expected_rate": null,
+        "ois_3m": 0.0,
+        "ois_2y": 0.08
+      },
+      "real_rate": null,
+      "expected_gap": null
     }
   ]
 }

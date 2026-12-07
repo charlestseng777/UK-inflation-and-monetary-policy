@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T05:14:07+00:00",
- "as_of": "2026-11-24",
+ "generated_at": "2026-12-07T05:14:14+00:00",
+ "as_of": "2026-12-01",
  "contracts": [{"id": "c096742", "label": "GBP/USD (CME)", "code": "096742"}, {"id": "c299741", "label": "EUR/GBP cross (CME)", "code": "299741"}],
  "weekly": [
   {"date":"2018-01-02","c096742_lev":29699,"c096742_am":-34467,"c299741_lev":-4344,"c299741_am":17558},
@@ -467,7 +467,8 @@
   {"date":"2026-11-03","c096742_lev":26663,"c096742_am":-121163,"c299741_lev":1484,"c299741_am":14308},
   {"date":"2026-11-10","c096742_lev":34495,"c096742_am":-105960,"c299741_lev":1416,"c299741_am":14597},
   {"date":"2026-11-17","c096742_lev":28790,"c096742_am":-104615,"c299741_lev":1115,"c299741_am":14697},
-  {"date":"2026-11-24","c096742_lev":26908,"c096742_am":-99106,"c299741_lev":-413,"c299741_am":14632}
+  {"date":"2026-11-24","c096742_lev":26908,"c096742_am":-99106,"c299741_lev":-413,"c299741_am":14632},
+  {"date":"2026-12-01","c096742_lev":20693,"c096742_am":-94585,"c299741_lev":840,"c299741_am":14664}
  ],
- "latest": [{"id": "c096742", "label": "GBP/USD (CME)", "code": "096742", "as_of": "2026-11-24", "lev_net": 26908, "am_net": -99106, "dealer_net": 89353, "oi": 258288, "lev_pct_oi": 10.42, "lev_change": -1882, "am_change": 5509, "lev_z": -0.35, "am_z": -0.83, "lev_pctile": 32}, {"id": "c299741", "label": "EUR/GBP cross (CME)", "code": "299741", "as_of": "2026-11-24", "lev_net": -413, "am_net": 14632, "dealer_net": -22591, "oi": 43670, "lev_pct_oi": -0.95, "lev_change": -1528, "am_change": -65, "lev_z": 1.0, "am_z": 0.22, "lev_pctile": 87}]
+ "latest": [{"id": "c096742", "label": "GBP/USD (CME)", "code": "096742", "as_of": "2026-12-01", "lev_net": 20693, "am_net": -94585, "dealer_net": 93525, "oi": 281929, "lev_pct_oi": 7.34, "lev_change": -6215, "am_change": 4521, "lev_z": -0.75, "am_z": -0.72, "lev_pctile": 21}, {"id": "c299741", "label": "EUR/GBP cross (CME)", "code": "299741", "as_of": "2026-12-01", "lev_net": 840, "am_net": 14664, "dealer_net": -22301, "oi": 44360, "lev_pct_oi": 1.89, "lev_change": 1253, "am_change": 32, "lev_z": 1.33, "am_z": 0.23, "lev_pctile": 93}]
 }

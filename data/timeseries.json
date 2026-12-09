@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:14:03+00:00",
+  "generated_at": "2026-12-09T05:14:11+00:00",
   "start": "2015-01",
   "observations": [
     {
@@ -8884,9 +8884,9 @@
       "expected_rate": 4.22,
       "ois_m1": 3.99,
       "ois_m2": 4.16,
-      "pricing_bp": 22.0,
-      "ois_3m": 4.21,
-      "ois_2y": 4.7,
+      "pricing_bp": 21.8,
+      "ois_3m": 4.23,
+      "ois_2y": 4.67,
       "contributions": {
         "services": null,
         "core_goods": null,
@@ -8924,8 +8924,8 @@
         "gdp_growth": null,
         "policy_rate": 0.0,
         "expected_rate": 0.0,
-        "ois_3m": 0.01,
-        "ois_2y": 0.02
+        "ois_3m": 0.03,
+        "ois_2y": -0.01
       },
       "real_rate": null,
       "expected_gap": 0.22

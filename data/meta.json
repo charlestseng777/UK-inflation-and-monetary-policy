@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-16T05:14:10+00:00",
-  "latest_month": "2026-10",
+  "generated_at": "2026-12-17T05:14:43+00:00",
+  "latest_month": "2026-11",
   "latest": {
     "headline_cpi": 3.6,
-    "core_cpi": 2.78,
+    "core_cpi": 2.71,
     "services_cpi": 3.7,
-    "policy_rate": 3.75,
-    "real_rate": 0.15,
-    "wage_growth": 3.4,
-    "gdp_growth": 2.28,
-    "expected_rate": 4.0,
-    "ois_3m": 4.01,
-    "ois_2y": 4.64
+    "policy_rate": 4.0,
+    "real_rate": 0.4,
+    "wage_growth": null,
+    "gdp_growth": null,
+    "expected_rate": 4.22,
+    "ois_3m": 4.2,
+    "ois_2y": 4.68
   },
   "mom": {
-    "headline_cpi": 0.1,
-    "core_cpi": -0.01,
+    "headline_cpi": 0.0,
+    "core_cpi": -0.07,
     "services_cpi": 0.0,
     "core_goods_cpi": 0.0,
-    "food_cpi": -0.4,
-    "energy_cpi": 1.53,
-    "alcohol_tobacco_cpi": 2.0,
-    "wage_growth": -0.2,
-    "gdp_growth": 0.2,
-    "policy_rate": 0.0,
-    "expected_rate": 0.04,
-    "ois_3m": 0.13,
-    "ois_2y": -0.01
+    "food_cpi": 0.6,
+    "energy_cpi": -2.4,
+    "alcohol_tobacco_cpi": 0.8,
+    "wage_growth": null,
+    "gdp_growth": null,
+    "policy_rate": 0.25,
+    "expected_rate": 0.22,
+    "ois_3m": 0.19,
+    "ois_2y": 0.04
   },
   "rate_changes": [
     {
@@ -7565,7 +7565,7 @@
         "title": "Fed lifts rates a quarter point after BoE’s November hike, which Taylor calls insurance",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeU1sY0J6NktQSGxiLUdfMDBEVDJUZW14aXpzTHM4a3BSTXJHVUFSU003UXNZWmhDbFhOeU5TcU02UTBCSzVWVHF0Y2xrQWIwTEZtRGxMLTJUMGZpMHpQeUhnTTFzQ0JNd2lacUdfbEJZekpKaVkyV2FkdW9xX3ZIRG5XUG1tWUZkMnVKTnV3MjVlSktJ?oc=5",
         "source": "Financial-News.co.uk",
-        "published": "2026-12-12T14:45:19+00:00"
+        "published": "2026-12-12T14:44:40+00:00"
       },
       {
         "title": "Nearly half of BoE policymakers to leave within a week next year",
@@ -7580,48 +7580,48 @@
         "published": "2026-11-02T08:00:00+00:00"
       },
       {
+        "title": "Case for interest rate rise 'not compelling', MPC member says",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOHRZaUJQalhuelRxRk1ReDdsNXM0Nnl3Rk5MRktOeWJaajJySkdkTVIzYnNEay02YmdHMVNzMmFBc1FWbUZkWnZsdDNJaWpiZUVkeW1mLXg4cm9xMUkxTDdGT3ZKTUdtM2owdllBUEVPQ01xUGp2bk90bXNFZmR4ZUI5QU9hRmlhV3AxUTBBV3N2bUZMYjBCTWZUZDNnUGVK?oc=5",
+        "source": "Financial Reporter",
+        "published": "2026-09-30T07:00:00+00:00"
+      },
+      {
         "title": "Searching for signposts − speech by Alan Taylor",
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbG0wOUtsNlhZem1hMUFNZDk1bVEzZTVuMmF3Ti1FdHhjM3h6Z2xGYklPS3NBTUdrNU5KNnktWnBPaDR4ZGNuaE5tN0taOEx3b1pQU2t4YXFnUHl0TnNPdU0wbHpXcWxjYTl6VExXWERfbUFuSm5PVnJ5NC1TdVJwZTd2TXpqbEJLU3k0S3NFM1R0c3Body02bzNudVFNTFdP?oc=5",
         "source": "Bank of England",
-        "published": "2026-09-29T07:00:00+00:00"
-      },
-      {
-        "title": "Bank of England’s Taylor: No need for interest rate hike",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNlBLRm5JVVdQOW9jVXE4ME9HbUpSc1BObTloU3lqUUZidVF5aXo1WjFqSjRUMjNtSDR4dFNBTURQRXZzX1diR0hSTWxrOXR5ME9FQktlN0p3ajFFd3JlWnllSlllaDdoMU1HSFRHLTA4YndWNFhCTTJ2T24xT2lsWXZQSzU?oc=5",
-        "source": "City AM",
         "published": "2026-09-29T07:00:00+00:00"
       }
     ],
     "Andrew Bailey": [
       {
-        "title": "UK inflation could hit 3.7% as households face further cost-of-living pressure",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOVFQZ1BOY0VwM24xd2E2dElGU1cwQ19SN0NMUXRfcm5aV3N2WXNiOGE2R21COFJKanhheExycWtQeU5CRDhEemhoRTN4WkV4MEtjLTRsRko5WE16WUdoY0c5QmVnNmt1NXRuUUNVQXdmZzViT3FsTzJzcE12eXJPMzlILWZtRl80MkFTaHBHb1ZrZDFDSERuZnRxYm5vdw?oc=5",
-        "source": "The Worcester News",
-        "published": "2026-12-15T15:46:46+00:00"
+        "title": "Bank of England likely to raise interest rates despite steadier inflation",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNHNlcWdveFRUVUNXOE9OR212S3pucTNiNU04NE9jRUFPSHQtck5YN01rVVV3WFFSaml1UnVSQ3NUVFVRY1JzLXB4eDVQYllVRGtvWG9oX20wUFJ6bUtZSUlBS2hqWmlYelVIbU1ZdXJFN3BXdHpENmw4QWJQNGhXb25GRzZSNVdGYXpOcF9zRUpRSkhWVG9iNGVocWd6NkJfT20tV29DaDFQWDlacjRaaHN3?oc=5",
+        "source": "The Independent",
+        "published": "2026-12-17T02:45:00+00:00"
       },
       {
-        "title": "Higher interest rates cannot cut food prices or create oil and gas",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ0FlcVFodVBoZk9adjB4aGlRRTRIZHI0ZkhRekQyWEZCdkFHT1ZaVnN5VnlseVczcGpfUjRiaTg4d3NPaGxTSkNGM3pBUGY4OS1nYklnY1p5b3dNSWtEUk1FcV9FTW5kWGhZUVFVazd0V29HSkZlUFUyOTVzWHJHcFB1Ri1PUWRoUm5XS2NNYjJPZnZsN2VKc3NqallSUndiQkhSWUt0dGJLSlU?oc=5",
-        "source": "The National Scot",
-        "published": "2026-12-15T13:22:06+00:00"
+        "title": "Interest rate hike a ‘close call’ for Bank of England after inflation steadies",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbnJVaGd0ODBWNlJpYkFrVGMzSEt5U21tbXZFYW81QVVZNHdQTVZnNzA1YjNQekZOb0FHMkJ5QUZaN0tzTzhzSnlFdWdpX2hUcDd2U19lT2ZXYi1XRFpFc3NmWlN6Q3l6WHdpVDllNl9GTUNqMTROX1BuelBlTGlndndnVENwbGt1emNmOUN5cVRWYWE1UWh4cm5NTnlDcW1JamlsSkdJU3BUUUpLWjRyMElXamgxa1E?oc=5",
+        "source": "London Evening Standard",
+        "published": "2026-12-16T15:13:22+00:00"
       },
       {
-        "title": "Why UK Jobs Data Seems Unlikely to Avert a Hike",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRXV3UXBwOTFVdkZQY182TmxHdXRlSFJvWUVKbUE5alVGZlg0Y0VJdEV2eTVobmViYmdBNV9tbWd3WEl0cWFpcEk2OS1CR0o5RXVzR1RMVzhrTVpGZkllZk9KMlZnbm1xSDNrTTJNQ3V0X3RfbVc4QzctLVR1UlFWelNqNEdnTzJRejktVVdiMDF1cm5LT3ZrTG5hTXQydnpNWkQtc083V1VNSkd5RF9IUTRIWUFWbUViYkp3alBzQ0NjUmxPbnh6OGpKaHhQNmt2VW1nM2x3dV9Ha21qd3gtODNSYk1wMnNya3dN?oc=5",
-        "source": "Bloomberg.com",
-        "published": "2026-12-15T12:52:00+00:00"
+        "title": "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS05YMkozTkNrRHR6NzZfcWF0bDNOamF3NWRaTDFyUV9aZHd6WDFVN1R4bUJLQTFORTBxM1M3dXg4OGNXRVpOUDY4cGNod3ZMRm9SczZIMVVhX2NOYXRTLWp4ZkFuU090ZV9IY2ttY0xnTjFZbm9XbmRNdUFmQmFqZDFxeUY2ZWVXdnFveVlOakJGWlNZdndfaDJNOGZpTTN1cGE3WlN2dDY0U2Vkb0FST0o5QjgzbHY1NldDUDRGSU1JbmM5LWFXS216b1FCdF9XY0RHUzVNSFnSAd4BQVVfeXFMUHFLQ3MzeGE3QkhwSFhSU0NOdFViNm45SHltQ3RxU29SLTVlcktxZm15cS02cHQtUWhVNVlFR3JTNFVNaFY4R1ZEY01JQXFzM19hbnF2VXJmaDVzNTJKMXhqaDh1OE1xWDJUUGZINVpiQjEyV01wNHdzYllXRWtEUU96VmtCd1FpckdQYUluc0M5bG0wTEY2elAtdHpkdzliSDlBUkh6UGZTeE5nY3N6VjN3WV9nQUdiRWY2cG9DUWZKQlJsS0pIdU1zbWwwWHV4SUxHb3hWcUlUT2VVOHlB?oc=5",
+        "source": "InformNNY.com",
+        "published": "2026-12-16T12:15:57+00:00"
+      },
+      {
+        "title": "Bank of England told to hold interest rates in shock call from top economists",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcGh3dDBQdHV0Ym1ZUXlleDIzZDUwdE9HMVNNVXBreUswRFZsQWVBYUpHODRUU2drUFloNGtxM0pyeHFJcVVodVctaXdKcHhFMUpuX083ZXViWnB0eFNmRDVRU2p3dGY4cV9VOEpXOFgzWk5tR25uUDVKUW5iX0pmSF9uUWtPTlFyM1VFMmxVN1FrZ21WVm95TXI1LXk3aWxPNFNj?oc=5",
+        "source": "City AM",
+        "published": "2026-12-16T10:54:02+00:00"
       },
       {
         "title": "Bank of England has no specific plans for an AI bubble pop",
         "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeGZaLXFOV1RwWGZqcFRUQnppejBHNVlJeTEyQnBPWGdkeGlodTk4ZkFJMENtel91c3RyWElpZElldkVCTjF4dVd0bE4wQTl2OGpJbUJ0NmtEb3F2Ym83blpnLTJRbmVkMXBSVS1jYXd0S2JQQk8ycU5JWk1sOG54OG5vNmtwXzk4Mzg0?oc=5",
         "source": "POLITICO.eu",
         "published": "2026-12-15T12:31:00+00:00"
-      },
-      {
-        "title": "Bank of England's Bailey: Public trust to shape AI business valuations",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbDRxQ0dwZHNGbm5MTXluX21FYkpyeWNiNkdQS2hqMDRiUklGVWx5LU5rSW5Ed3lQNHU2Z19way1aRDMwVlpOb0k2cVc2Q0xtWHRHSDE2S2JYbUYwM0lDMWFzNFZrQVhteVhGVEk2RXFDTTRSLU13ZFVVay0wU0xkY0QyaklyZVpseDM3TlUwUDBQeDlBZFlZekhjTS1GREV2MGxxcUxrR1lzM20wbFE?oc=5",
-        "source": "IDNFinancials",
-        "published": "2026-12-15T11:00:00+00:00"
       }
     ],
     "Catherine L Mann": [
@@ -7728,12 +7728,6 @@
         "published": "2026-12-05T08:00:00+00:00"
       },
       {
-        "title": "Nearly half of BoE policymakers to leave within a week next year",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2xFbG85bnozSGdTaWFmWkljeFlNaUV4NFpvQi0zVkszV0NrZ1NUbjZaNlEzRFB5UjByYTFTRWtPbHJWVWg3WUxuLXZ6UzIwUFVlaVBwSkI0dS13RDNtUjRlU3BrQ0lSRXJadjBUSGs2elVldHZTdnV3OG56VTNUaXpTRHE?oc=5",
-        "source": "Financial Times",
-        "published": "2026-11-29T08:00:00+00:00"
-      },
-      {
         "title": "BoE’s Pill Calls for Action to Safeguard UK Price Stability",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeE01QmNHYzhKUmNBU1c5ZXNvWm95LWx1MFpPLWJBMERPcktOSWRQa0MzR0VyODkzdHRtY0V3Qm90YXpHWlJ4YnB0N2VUS2l3QUp1cVdKaXVqOFU4MEdrOFlqZkhpbFYzNERVeTdrVDNVY1NtT2J6eVJBWE1Ib0x6aTRTaDFaUEk5NVo5WE9mQzhhZw?oc=5",
         "source": "Global Banking & Finance Review",
@@ -7748,7 +7742,13 @@
       {
         "title": "BOE’s Pill Says Action Needed to Maintain Inflation Credibility",
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQk9VTmR5Uk5nWGNaTFRRRDZmUXY2Y09NQmQtdTZTM1NXNlA4WkpRNmt5Ul9DN2c0N1owRUxoX256LUxITTg1amItczdvOVc2eXVhRzBhZ3p0dmZTeWFCRTA2MEp4NUdCT0ctdmRTY2FZZG84bHNiTHd6bXZJMFo3a29ZNW4zbnAxMmVEUVlURldFZ1JtQ2RRSmNvUFE2YnVDSEJtdjdhZ090WjZmQmlRUXNPblU?oc=5",
-        "source": "Bloomberg",
+        "source": "Bloomberg.com",
+        "published": "2026-11-23T08:00:00+00:00"
+      },
+      {
+        "title": "BoE's Pill urges action to maintain price stability",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ24xMmR5Zl9OZFp3dUhENTZGMnl1TzdTVG1rbEY2TFd6X1o2YUEtbk80bXRFQldUemQwcWN6VmpXQjRjOWYzUkhNdVF3cG1qcDRCbkxTVHZlbVNSdEE2dzRNa2RNN0F2Nmh5RzBwd1hjdFU4RnNWTkNEY3RFTlNZLS11c1R0UW9qbU1KbFVGazFwZllQVDcwZGxlb1IxeFE?oc=5",
+        "source": "Reuters",
         "published": "2026-11-23T08:00:00+00:00"
       }
     ],
@@ -7804,16 +7804,16 @@
         "published": "2026-12-01T15:25:00+00:00"
       },
       {
-        "title": "BoE’s Sarah Breeden flags January energy bill increase and mortgage market strain as rate decision approaches",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR2dXQUlZcjV3a1ZlUmVseWVHcF9ybmdCMDdKT2lhci1tVDF1UGhrY0hNVW1nLWZpNGI2djhxWHJsa1pNQjc3cXNVbm1JcmdLaEVQLTF6b0FndVF1UFdOYWZkU1BsS29RSzRJcFdmQ01nNC0wbUtjdi1uelVrcGhFaUZHRDdpTG5wWGdmdVJoZUxLcVJscU1MbG5HY2J3TE8xSzFyMnBieFA3cUVHYXJsWDV5VjBGeEdoVXZlY3NTMnZyNGEwd2FPODcwQzhQdmZfQXdPekluT0M0RHVVNlRn?oc=5",
-        "source": "Business Upturn",
-        "published": "2026-12-01T13:44:00+00:00"
-      },
-      {
         "title": "Bank of England's Breeden says a December rate hike is 'in play' but not assured",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbHFpMUl4YlAtM2FYa3R3MGlyazNuT3FTZUw2cXJIZF9sQ3BnYmVVNVkzbWRnNms1QjFfUlZwblNMSmFhV2lNcUk0ZVc2STZSU2RyejdjTmV6UjE4akk3ekdqTy0xOWsxU3k0TkxGUHEwakEwTlZUWlA2a09lcW9Vd0kzQQ?oc=5",
         "source": "Raleigh News & Observer",
         "published": "2026-12-01T13:11:43+00:00"
+      },
+      {
+        "title": "BANK OF ENGLAND DEPUTY GOVERNOR SARAH BREEDEN AT SOCIETY OF PROFESSIONAL ECONOMISTS: THE CASE FOR A RATE RISE IS IN PLAY BUT NOT ASSURED",
+        "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQaTVIUkNVVDdFRFFtS3NFVFFGSTBrRVQzRHBqRDdaSW40dW9zMmZrT0p2NGkza212OUp0VjJEM2tudkZtRmowWHQ5bm5uUXVlUWxrQjUxVWxPdkJleFRlUk5OZVp2Si1YR0phcGdDYVB6MFdkNXBsYkVxcnVuQmRYdFpWeWtNQldxMlVJWFRJS29PQ09oUG13ZzhIOXp4WkVBVXRRUFBSQi1ON19vajdvcGptRjhRaEJHcUpGWll2MWFBNVp5U1luUkowdlliVXdMVjBWd1A5UHhIa1JMRGk0NnU1alRDQ3RwTEk0azZZUVpRSE1kUTVuelU2Y1JvRkJ6THpEcDJhUFZqU1U0dzc5eDBUZ0tMejd2Zi1OamdaWQ?oc=5",
+        "source": "TradingView",
+        "published": "2026-12-01T08:00:00+00:00"
       }
     ],
     "Swati Dhingra": [
@@ -7842,20 +7842,14 @@
         "published": "2026-09-24T07:00:00+00:00"
       },
       {
-        "title": "Bank of England’s Dhingra says Iran war inflation impact clearer in winter",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR09GYXVzdUpDS1RMYkFmc1B5Z2ZCbHNOZE9YUFRxS1QyeXJYX0JWSUdUbjdYa2ZwU2pzd0dKd0htLXZZY3FzejR6bVhvWEpRd1FoZTNaVWYzY0xmSkdJMmgzX0M5blhiQzZKVXQza2pUQy04NnZKS1pzd3VEZEs0bnhCeldadGFyUmZjVHVPY2FyMXhtMUx1c1Z1WExwVlByQmFETExObmhZejhDNmx1OEdYVGh6cWRkeDVpbmtkZ3NlUU5sbUdBOFVn?oc=5",
-        "source": "Investing.com",
+        "title": "Winter Crucial for UK Inflation Risks, Says BoE's Dhingra",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZFRkbjEzZC1DTXotY1V0dlNSTjAyTDdkTHFjLXFmOUYzYzJRQjV2UHVDMHh6MThITWhTa25BMUNDVEVYb3N3Y25KNHpHNjQxaW9ucHNTdHZTVjhHUmtkaFFuTzR3YUwyNWEyV29jQ1hBM2trb2VDNUpOYnRhOGJsOGhUbzNCMmEyY0psY0VKSWF4UQ?oc=5",
+        "source": "Global Banking & Finance Review",
         "published": "2026-09-24T07:00:00+00:00"
       }
     ]
   },
   "upcoming_releases": [
-    {
-      "id": "cpi",
-      "label": "CPI inflation",
-      "source": "ONS",
-      "date": "2026-12-16"
-    },
     {
       "id": "boe_rate",
       "label": "BoE policy decision",
@@ -7873,16 +7867,22 @@
       "label": "Wage growth",
       "source": "ONS",
       "date": "2027-01-19"
+    },
+    {
+      "id": "cpi",
+      "label": "CPI inflation",
+      "source": "ONS",
+      "date": "2027-01-20"
     }
   ],
   "synthetic_mpc_curve": {
-    "as_of": "2026-12-14",
-    "spread_bps": 1.39,
+    "as_of": "2026-12-15",
+    "spread_bps": 1.38,
     "spread_method": "holt_linear_trend",
     "meetings": [
       {
         "meeting": "2026-12-17",
-        "tenor_days": 3,
+        "tenor_days": 2,
         "synthetic_ois": null,
         "implied_sonia": null,
         "implied_rate": null,
@@ -7894,21 +7894,21 @@
       },
       {
         "meeting": "2027-02-04",
-        "tenor_days": 52,
-        "synthetic_ois": 4.1782,
-        "implied_sonia": 4.2923,
-        "implied_rate": 4.3062,
-        "pricing_bp": 30.6,
+        "tenor_days": 51,
+        "synthetic_ois": 4.1946,
+        "implied_sonia": 4.2981,
+        "implied_rate": 4.3119,
+        "pricing_bp": 31.2,
         "direction": "hike",
         "full_steps_priced": 1,
-        "probability_next_step_pct": 22.5,
+        "probability_next_step_pct": 24.8,
         "source": "boe_ois_curve"
       },
       {
         "meeting": "2027-03-18",
-        "tenor_days": 94,
-        "synthetic_ois": 4.2292,
-        "implied_sonia": 4.4121,
+        "tenor_days": 93,
+        "synthetic_ois": 4.2413,
+        "implied_sonia": 4.4122,
         "implied_rate": 4.426,
         "pricing_bp": 42.6,
         "direction": "hike",
@@ -8032,215 +8032,215 @@
     }
   ],
   "rates": {
-    "latest_daily": "2026-12-14",
+    "latest_daily": "2026-12-15",
     "snapshot": {
       "bank_rate": {
         "value": 4.0,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "chg_1w": 0.0,
         "chg_1m": 0.0
       },
       "be_10y": {
-        "value": 3.032,
-        "date": "2026-12-14",
-        "chg_1w": -0.063,
-        "chg_1m": -0.177
+        "value": 3.031,
+        "date": "2026-12-15",
+        "chg_1w": -0.059,
+        "chg_1m": -0.178
       },
       "be_5y": {
-        "value": 3.162,
-        "date": "2026-12-14",
-        "chg_1w": -0.112,
-        "chg_1m": -0.281
+        "value": 3.151,
+        "date": "2026-12-15",
+        "chg_1w": -0.123,
+        "chg_1m": -0.292
       },
       "be_5y5y": {
-        "value": 2.902,
-        "date": "2026-12-14",
-        "chg_1w": -0.013,
-        "chg_1m": -0.074
+        "value": 2.91,
+        "date": "2026-12-15",
+        "chg_1w": 0.004,
+        "chg_1m": -0.066
       },
       "gilt_10y": {
-        "value": 5.009,
-        "date": "2026-12-14",
-        "chg_1w": -0.124,
-        "chg_1m": -0.313
+        "value": 4.975,
+        "date": "2026-12-15",
+        "chg_1w": -0.131,
+        "chg_1m": -0.347
       },
       "gilt_2y": {
-        "value": 4.549,
-        "date": "2026-12-14",
-        "chg_1w": -0.111,
-        "chg_1m": -0.194
+        "value": 4.494,
+        "date": "2026-12-15",
+        "chg_1w": -0.173,
+        "chg_1m": -0.249
       },
       "gilt_30y": {
         "value": 5.535,
-        "date": "2026-12-14",
-        "chg_1w": -0.08,
+        "date": "2026-12-15",
+        "chg_1w": -0.046,
         "chg_1m": -0.261
       },
       "gilt_5y": {
-        "value": 4.661,
-        "date": "2026-12-14",
-        "chg_1w": -0.143,
-        "chg_1m": -0.3
+        "value": 4.608,
+        "date": "2026-12-15",
+        "chg_1w": -0.183,
+        "chg_1m": -0.353
       },
       "gilt_ois_2y": {
-        "value": 1.1,
-        "date": "2026-12-14",
-        "chg_1w": 2.3,
-        "chg_1m": 2.3
+        "value": -0.6,
+        "date": "2026-12-15",
+        "chg_1w": 1.3,
+        "chg_1m": 0.6
       },
       "ois_1y": {
-        "value": 4.484,
-        "date": "2026-12-14",
-        "chg_1w": -0.082,
-        "chg_1m": -0.071
+        "value": 4.471,
+        "date": "2026-12-15",
+        "chg_1w": -0.104,
+        "chg_1m": -0.084
       },
       "ois_2y": {
-        "value": 4.538,
-        "date": "2026-12-14",
-        "chg_1w": -0.133,
-        "chg_1m": -0.217
+        "value": 4.499,
+        "date": "2026-12-15",
+        "chg_1w": -0.188,
+        "chg_1m": -0.256
       },
       "priced_12m": {
-        "value": 68.0,
-        "date": "2026-12-14",
-        "chg_1w": -15.5,
-        "chg_1m": -27.9
+        "value": 63.4,
+        "date": "2026-12-15",
+        "chg_1w": -22.1,
+        "chg_1m": -32.5
       },
       "real_10y": {
-        "value": 1.977,
-        "date": "2026-12-14",
-        "chg_1w": -0.061,
-        "chg_1m": -0.136
+        "value": 1.945,
+        "date": "2026-12-15",
+        "chg_1w": -0.071,
+        "chg_1m": -0.168
       },
       "s2s10": {
-        "value": 46.0,
-        "date": "2026-12-14",
-        "chg_1w": -1.3,
-        "chg_1m": -11.9
+        "value": 48.2,
+        "date": "2026-12-15",
+        "chg_1w": 4.3,
+        "chg_1m": -9.7
       },
       "s5s30": {
-        "value": 87.4,
-        "date": "2026-12-14",
-        "chg_1w": 6.3,
-        "chg_1m": 3.9
+        "value": 92.7,
+        "date": "2026-12-15",
+        "chg_1w": 13.7,
+        "chg_1m": 9.2
       },
       "sonia": {
         "value": 3.986,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "chg_1w": 0.0,
         "chg_1m": 0.003
       }
     },
     "ois_curve": {
-      "as_of": "2026-12-14",
-      "sonia": 3.9863,
+      "as_of": "2026-12-15",
+      "sonia": 3.9862,
       "bank_rate": 4.0,
       "points": [
         {
           "tenor": "1M",
-          "rate": 4.15,
-          "vs_sonia_bp": 16.4
+          "rate": 4.17,
+          "vs_sonia_bp": 18.4
         },
         {
           "tenor": "3M",
-          "rate": 4.224,
-          "vs_sonia_bp": 23.8
+          "rate": 4.238,
+          "vs_sonia_bp": 25.2
         },
         {
           "tenor": "6M",
-          "rate": 4.34,
-          "vs_sonia_bp": 35.3
+          "rate": 4.345,
+          "vs_sonia_bp": 35.9
         },
         {
           "tenor": "1Y",
-          "rate": 4.484,
-          "vs_sonia_bp": 49.7
+          "rate": 4.471,
+          "vs_sonia_bp": 48.5
         },
         {
           "tenor": "18M",
-          "rate": 4.537,
-          "vs_sonia_bp": 55.1
+          "rate": 4.51,
+          "vs_sonia_bp": 52.4
         },
         {
           "tenor": "2Y",
-          "rate": 4.538,
-          "vs_sonia_bp": 55.1
+          "rate": 4.499,
+          "vs_sonia_bp": 51.3
         },
         {
           "tenor": "3Y",
-          "rate": 4.484,
-          "vs_sonia_bp": 49.7
+          "rate": 4.435,
+          "vs_sonia_bp": 44.8
         }
       ]
     },
     "mpc_ois": {
       "source": "refinitiv",
-      "reference_sonia": 3.9863,
+      "reference_sonia": 3.9862,
       "bank_rate": 4.0,
       "meetings": [
         {
           "ric": "GBPMPCOISM1=",
-          "date": "2026-12-15",
-          "rate": 4.1973,
-          "meeting": "2026-12-17",
-          "cumulative_bp": 21.1,
-          "change_bp": 21.1
+          "date": "2026-12-16",
+          "rate": 4.1793,
+          "meeting": "2027-02-04",
+          "cumulative_bp": 19.3,
+          "change_bp": 19.3
         },
         {
           "ric": "GBPMPCOISM2=",
-          "date": "2026-12-15",
-          "rate": 4.3235,
-          "meeting": "2027-02-04",
-          "cumulative_bp": 33.7,
-          "change_bp": 12.6
+          "date": "2026-12-16",
+          "rate": 4.3,
+          "meeting": "2027-03-18",
+          "cumulative_bp": 31.4,
+          "change_bp": 12.1
         },
         {
           "ric": "GBPMPCOISM3=",
-          "date": "2026-12-15",
-          "rate": 4.4212,
-          "meeting": "2027-03-18",
-          "cumulative_bp": 43.5,
-          "change_bp": 9.8
+          "date": "2026-12-16",
+          "rate": 4.3837,
+          "meeting": "2027-04-29",
+          "cumulative_bp": 39.8,
+          "change_bp": 8.4
         },
         {
           "ric": "GBPMPCOISM4=",
-          "date": "2026-12-15",
-          "rate": 4.5231,
-          "meeting": "2027-04-29",
-          "cumulative_bp": 53.7,
-          "change_bp": 10.2
+          "date": "2026-12-16",
+          "rate": 4.4813,
+          "meeting": "2027-06-17",
+          "cumulative_bp": 49.5,
+          "change_bp": 9.8
         },
         {
           "ric": "GBPMPCOISM5=",
-          "date": "2026-12-15",
-          "rate": 4.5725,
-          "meeting": "2027-06-17",
-          "cumulative_bp": 58.6,
-          "change_bp": 4.9
+          "date": "2026-12-16",
+          "rate": 4.5152,
+          "meeting": "2027-07-29",
+          "cumulative_bp": 52.9,
+          "change_bp": 3.4
         },
         {
           "ric": "GBPMPCOISM6=",
-          "date": "2026-12-15",
-          "rate": 4.6249,
-          "meeting": "2027-07-29",
-          "cumulative_bp": 63.9,
-          "change_bp": 5.2
+          "date": "2026-12-16",
+          "rate": 4.5679,
+          "meeting": "2027-09-16",
+          "cumulative_bp": 58.2,
+          "change_bp": 5.3
         },
         {
           "ric": "GBPMPCOISM7=",
-          "date": "2026-12-15",
-          "rate": 4.624,
-          "meeting": "2027-09-16",
-          "cumulative_bp": 63.8,
-          "change_bp": -0.1
+          "date": "2026-12-16",
+          "rate": 4.5636,
+          "meeting": "2027-11-04",
+          "cumulative_bp": 57.7,
+          "change_bp": -0.4
         },
         {
           "ric": "GBPMPCOISM8=",
-          "date": "2026-12-15",
-          "rate": 4.6143,
-          "meeting": "2027-11-04",
-          "cumulative_bp": 62.8,
-          "change_bp": -1.0
+          "date": "2026-12-16",
+          "rate": 4.546,
+          "meeting": "2027-12-16",
+          "cumulative_bp": 56.0,
+          "change_bp": -1.8
         }
       ]
     },
@@ -8412,14 +8412,14 @@
     },
     "notes": [],
     "next_meetings": [
-      "2026-12-17",
       "2027-02-04",
       "2027-03-18",
       "2027-04-29",
       "2027-06-17",
       "2027-07-29",
       "2027-09-16",
-      "2027-11-04"
+      "2027-11-04",
+      "2027-12-16"
     ]
   },
   "rates_sources": {
@@ -8441,28 +8441,64 @@
     "added_months": [],
     "revised_values": [
       {
-        "date": "2026-09",
-        "field": "wage_growth",
-        "from": 3.5,
+        "date": "2026-11",
+        "field": "headline_cpi",
+        "from": null,
         "to": 3.6
       },
       {
-        "date": "2026-10",
-        "field": "wage_growth",
+        "date": "2026-11",
+        "field": "core_cpi",
         "from": null,
-        "to": 3.4
+        "to": 2.71
+      },
+      {
+        "date": "2026-11",
+        "field": "services_cpi",
+        "from": null,
+        "to": 3.7
+      },
+      {
+        "date": "2026-11",
+        "field": "core_goods_cpi",
+        "from": null,
+        "to": 1.05
+      },
+      {
+        "date": "2026-11",
+        "field": "food_cpi",
+        "from": null,
+        "to": 1.5
+      },
+      {
+        "date": "2026-11",
+        "field": "energy_cpi",
+        "from": null,
+        "to": 17.0
+      },
+      {
+        "date": "2026-11",
+        "field": "alcohol_tobacco_cpi",
+        "from": null,
+        "to": 5.3
       },
       {
         "date": "2026-12",
         "field": "expected_rate",
-        "from": 4.23,
-        "to": 4.21
+        "from": 4.21,
+        "to": 4.2
+      },
+      {
+        "date": "2026-12",
+        "field": "ois_3m",
+        "from": 4.22,
+        "to": 4.24
       },
       {
         "date": "2026-12",
         "field": "ois_2y",
-        "from": 4.55,
-        "to": 4.54
+        "from": 4.54,
+        "to": 4.5
       }
     ],
     "has_changes": true

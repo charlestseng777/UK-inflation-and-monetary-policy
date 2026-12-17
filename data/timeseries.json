@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:14:10+00:00",
+  "generated_at": "2026-12-17T05:14:43+00:00",
   "start": "2015-01",
   "observations": [
     {
@@ -8808,14 +8808,14 @@
     },
     {
       "date": "2026-11",
-      "headline_cpi": null,
-      "core_cpi": null,
-      "services_cpi": null,
-      "goods_cpi": null,
-      "core_goods_cpi": null,
-      "food_cpi": null,
-      "energy_cpi": null,
-      "alcohol_tobacco_cpi": null,
+      "headline_cpi": 3.6,
+      "core_cpi": 2.71,
+      "services_cpi": 3.7,
+      "goods_cpi": 3.4,
+      "core_goods_cpi": 1.05,
+      "food_cpi": 1.5,
+      "energy_cpi": 17.0,
+      "alcohol_tobacco_cpi": 5.3,
       "wage_growth": null,
       "gdp_growth": null,
       "policy_rate": 4.0,
@@ -8826,12 +8826,12 @@
       "ois_3m": 4.2,
       "ois_2y": 4.68,
       "contributions": {
-        "services": null,
-        "core_goods": null,
-        "food": null,
-        "energy": null,
-        "alcohol_tobacco": null,
-        "other": null
+        "services": 1.74,
+        "core_goods": 0.34,
+        "food": 0.16,
+        "energy": 0.99,
+        "alcohol_tobacco": 0.2,
+        "other": 0.17
       },
       "weights": {
         "services": 470.0,
@@ -8841,23 +8841,23 @@
         "alcohol_tobacco": 37.2
       },
       "index": {
-        "headline": null,
-        "core": null,
-        "services": null,
-        "core_goods": null,
-        "energy": null,
-        "food": null,
-        "alcohol_tobacco": null
+        "headline": 144.5,
+        "core": 140.0,
+        "services": 149.7,
+        "core_goods": 125.0,
+        "energy": 179.6,
+        "food": 145.1,
+        "alcohol_tobacco": 164.4
       },
-      "headline_contribution": null,
+      "headline_contribution": 3.6,
       "mom": {
-        "headline_cpi": null,
-        "core_cpi": null,
-        "services_cpi": null,
-        "core_goods_cpi": null,
-        "food_cpi": null,
-        "energy_cpi": null,
-        "alcohol_tobacco_cpi": null,
+        "headline_cpi": 0.0,
+        "core_cpi": -0.07,
+        "services_cpi": 0.0,
+        "core_goods_cpi": 0.0,
+        "food_cpi": 0.6,
+        "energy_cpi": -2.4,
+        "alcohol_tobacco_cpi": 0.8,
         "wage_growth": null,
         "gdp_growth": null,
         "policy_rate": 0.25,
@@ -8865,7 +8865,7 @@
         "ois_3m": 0.19,
         "ois_2y": 0.04
       },
-      "real_rate": null,
+      "real_rate": 0.4,
       "expected_gap": 0.22
     },
     {
@@ -8881,12 +8881,12 @@
       "wage_growth": null,
       "gdp_growth": null,
       "policy_rate": 4.0,
-      "expected_rate": 4.21,
+      "expected_rate": 4.2,
       "ois_m1": 3.99,
-      "ois_m2": 4.17,
-      "pricing_bp": 20.6,
-      "ois_3m": 4.22,
-      "ois_2y": 4.54,
+      "ois_m2": 4.18,
+      "pricing_bp": 20.4,
+      "ois_3m": 4.24,
+      "ois_2y": 4.5,
       "contributions": {
         "services": null,
         "core_goods": null,
@@ -8923,12 +8923,12 @@
         "wage_growth": null,
         "gdp_growth": null,
         "policy_rate": 0.0,
-        "expected_rate": -0.01,
-        "ois_3m": 0.02,
-        "ois_2y": -0.14
+        "expected_rate": -0.02,
+        "ois_3m": 0.04,
+        "ois_2y": -0.18
       },
       "real_rate": null,
-      "expected_gap": 0.21
+      "expected_gap": 0.2
     }
   ]
 }

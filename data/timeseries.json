@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:14:43+00:00",
+  "generated_at": "2026-12-18T05:14:32+00:00",
   "start": "2015-01",
   "observations": [
     {
@@ -8881,12 +8881,12 @@
       "wage_growth": null,
       "gdp_growth": null,
       "policy_rate": 4.0,
-      "expected_rate": 4.2,
+      "expected_rate": 4.22,
       "ois_m1": 3.99,
-      "ois_m2": 4.18,
-      "pricing_bp": 20.4,
-      "ois_3m": 4.24,
-      "ois_2y": 4.5,
+      "ois_m2": 4.19,
+      "pricing_bp": 21.7,
+      "ois_3m": 4.22,
+      "ois_2y": 4.47,
       "contributions": {
         "services": null,
         "core_goods": null,
@@ -8923,12 +8923,12 @@
         "wage_growth": null,
         "gdp_growth": null,
         "policy_rate": 0.0,
-        "expected_rate": -0.02,
-        "ois_3m": 0.04,
-        "ois_2y": -0.18
+        "expected_rate": 0.0,
+        "ois_3m": 0.02,
+        "ois_2y": -0.21
       },
       "real_rate": null,
-      "expected_gap": 0.2
+      "expected_gap": 0.22
     }
   ]
 }
